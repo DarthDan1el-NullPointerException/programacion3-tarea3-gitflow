@@ -1,3 +1,4 @@
 - Project setup (entity, repository, config)
 - Create task endpoint
 - Read tasks endpoints
+- Update task endpoint
