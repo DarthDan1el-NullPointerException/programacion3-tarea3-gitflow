@@ -1,0 +1,1 @@
+- Project setup (entity, repository, config)
