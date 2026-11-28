@@ -1,1 +1,2 @@
 - Project setup (entity, repository, config)
+- Create task endpoint
