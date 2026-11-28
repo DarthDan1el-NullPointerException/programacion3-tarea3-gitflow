@@ -2,3 +2,4 @@
 - Create task endpoint
 - Read tasks endpoints
 - Update task endpoint
+- Delete task endpoint
